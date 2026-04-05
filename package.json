@@ -1,0 +1,20 @@
+{
+  "name": "premium-supps",
+  "version": "1.0.0",
+  "description": "Premiumsupps — Australia's #1 Supplement Store Landing Page",
+  "private": true,
+  "scripts": {
+    "dev": "serve . -l 3000",
+    "start": "serve . -l 3000"
+  },
+  "keywords": [
+    "supplements",
+    "ecommerce",
+    "landing-page"
+  ],
+  "author": "Premiumsupps",
+  "license": "ISC",
+  "devDependencies": {
+    "serve": "^14.2.6"
+  }
+}
